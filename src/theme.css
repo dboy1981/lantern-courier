@@ -1,0 +1,30 @@
+/* 这个游戏的颜色 */
+:root {
+  --ink: #f7ecd4;
+  --back: #12162b;
+  --panel: #262b44;
+  --glass: rgb(18 22 43 / .78);
+  --shade: rgb(12 14 30 / .6);
+  --cover: linear-gradient(rgb(18 22 43 / .85), rgb(18 22 43 / .1) 42% 58%, rgb(18 22 43 / .85));
+  --button: #feae34;
+  --button-ink: #3f2631;
+  --round: 6px;
+}
+
+/* 像素图放大时不要糊 */
+img { image-rendering: pixelated; }
+h1 { color: #ffe9a8; text-shadow: 0 4px #3f2631, 0 0 32px rgb(254 174 52 / .6); }
+#start p { text-shadow: 0 1px 6px #12162b; }
+.quiet { color: var(--ink); background: #3a4466; }
+
+/* 第二排：背着的信和灯油。提示往下让一让 */
+#bag { position: absolute; top: 48px; left: 0; }
+#bag img { width: auto; height: 16px; }
+#bag b { margin-right: 6px; }
+#oil { width: 72px; height: 10px; appearance: none; border: 0; background: rgb(255 255 255 / .18); border-radius: 3px; overflow: hidden; }
+#oil::-webkit-progress-bar { background: transparent; }
+#oil::-webkit-progress-value { background: var(--button); }
+#oil::-moz-progress-bar { background: var(--button); }
+#oil.low::-webkit-progress-value { background: #e43b44; }
+#oil.low::-moz-progress-bar { background: #e43b44; }
+#say { top: calc(var(--top) + 96px); }

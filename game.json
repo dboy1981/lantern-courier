@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "title": {
+    "zh": "灯笼信使",
+    "en": "Lantern Courier"
+  },
+  "summary": {
+    "zh": "天黑以后提着灯笼送信。把八封信送到八户人家，躲开影子，别让灯油烧完。",
+    "en": "Deliver eight letters by lantern light. Dodge the shadows and do not let your oil run out."
+  },
+  "tags": [
+    "像素",
+    "送信",
+    "躲避"
+  ],
+  "devices": [
+    "phone",
+    "computer"
+  ],
+  "entry": "index.html",
+  "engine": "phaser@4.3.0",
+  "license": {
+    "code": "MIT",
+    "assets": "CC0-1.0"
+  },
+  "publishers": [
+    "dboy1981"
+  ]
+}
